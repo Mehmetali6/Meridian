@@ -59,6 +59,16 @@ export function SiteFooter({ onOpenDesk }: { onOpenDesk: () => void }) {
             {t.footer.disclaimer}
           </button>
         </nav>
+<div className="mt-5 flex justify-center">
+  <a
+    href="https://bullionvault.com/from/MERIDIANBULL"
+    target="_blank"
+    rel="noopener noreferrer sponsored"
+    className="rounded-lg border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-xs font-semibold text-amber-300 transition hover:bg-amber-500/20"
+  >
+    Buy &amp; Store Physical Gold (BullionVault) →
+  </a>
+</div>
 
      <div className="mt-4 text-center text-sm font-medium text-amber-400">
   Contact: <a href="mailto:meridianbullion@gmail.com" className="underline">meridianbullion@gmail.com</a>
