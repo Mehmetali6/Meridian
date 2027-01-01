@@ -60,7 +60,10 @@ export function SiteFooter({ onOpenDesk }: { onOpenDesk: () => void }) {
           </button>
         </nav>
 
-        {/* FAQ */}
+     <div className="mt-4 text-center text-sm font-medium text-amber-400">
+  Contact: <a href="mailto:meridianbullion@gmail.com" className="underline">meridianbullion@gmail.com</a>
+</div>
+   {/* FAQ */}
         <section className="mt-10" aria-label={t.footer.faqTitle}>
           <h2 className="text-center font-display text-sm font-bold uppercase tracking-widest text-slate-400">
             {t.footer.faqTitle}
